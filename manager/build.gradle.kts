@@ -66,6 +66,8 @@ subprojects {
             defaultConfig {
                 minSdk = androidMinSdkVersion
                 if (this is ApplicationDefaultConfig) {
+                    applicationId = "ru.zdevs.zarchiver"
+                    
                     targetSdk = androidTargetSdkVersion
                     versionCode = managerVersionCode
                     versionName = managerVersionName
